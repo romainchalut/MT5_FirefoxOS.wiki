@@ -1,0 +1,1 @@
+Ce wiki est maintenu par l'équipe des Miagistes de Nice et d'Evry !
