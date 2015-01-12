@@ -15,4 +15,5 @@ Parceque dans le projet il faudra être capables de lire des fichiers audio depu
 ### Firefox OS
 Simulateur Firefox OS dans Firefox : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
 
-
+### GitHub 
+Forker un repo : http://christopheducamp.com/2013/12/16/forker-un-repo-github/
