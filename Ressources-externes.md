@@ -14,7 +14,8 @@ Regarder ce code et le comparer avec l'exemple qui lit un fichier audio via URL 
 Parceque dans le projet il faudra être capables de lire des fichiers audio depuis la carte SD ou depuis le web, et aussi lire depuis le web et enregistrer en local.
 
 ### Firefox OS
-Simulateur Firefox OS dans Firefox : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
+* Simulateur Firefox OS dans Firefox : [http://blog.chrislowis.co.uk/waw.html](Simulateur Firefox OS)
+* Créer une application Hello World sur Firefox OS : [http://javascriptplayground.com/blog/2013/07/firefoxos1/](Hello World Firefox OS)
 
 ### GitHub 
 Forker un repo : http://christopheducamp.com/2013/12/16/forker-un-repo-github/
