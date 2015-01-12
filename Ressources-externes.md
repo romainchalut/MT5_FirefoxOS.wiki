@@ -1,0 +1,17 @@
+## Ressources externes 
+
+### Web Audio
+
+Transparents Michel Buffa sur Web Audio : [http://mainline.essi.fr/HTML5slides/chapter2audioFR.html#1](http://mainline.essi.fr/HTML5slides/chapter2audioFR.html#1)
+Web Audio demos : [http://webaudiodemos.appspot.com/](http://webaudiodemos.appspot.com/)
+S'abonner à la mailing liste "Web Audio Weekly" et parcourir les anciens numéros pour chercher des tutos, des exemples etc intéressants : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
+S'inscire sur Google+ et aller voir les communautés Web Audio, Firefox OS etc.
+Il y a aussi des articles intéressants sur Web Audio sur le site [html5rocks.com](html5rocks.com)
+
+### Firefox OS
+Simulateur Firefox OS dans Firefox : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
+
+Regarder ce code et le comparer avec l'exemple qui lit un fichier audio via URL et le joue, c'est quasi identique : http://jsbin.com/yocifi/1/edit
+
+Parceque dans le projet il faudra être capables de lire des fichiers audio depuis la carte SD ou depuis le web, et aussi lire depuis le web et enregistrer en local.
+
