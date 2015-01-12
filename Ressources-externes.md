@@ -20,4 +20,4 @@ Parceque dans le projet il faudra être capables de lire des fichiers audio depu
 
 
 ### GitHub 
-Forker un repo : http://christopheducamp.com/2013/12/16/forker-un-repo-github/
+* Forker un repo : http://christopheducamp.com/2013/12/16/forker-un-repo-github/
