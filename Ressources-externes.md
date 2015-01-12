@@ -2,6 +2,7 @@
 
 ### Web Audio
 
+* Intranet de M. Buffa (concernant le projet) : [http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015](http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015)
 * Transparents Michel Buffa sur Web Audio : [http://mainline.essi.fr/HTML5slides/chapter2audioFR.html#1](http://mainline.essi.fr/HTML5slides/chapter2audioFR.html#1)
 * Web Audio demos : [http://webaudiodemos.appspot.com/](http://webaudiodemos.appspot.com/)
 * S'abonner à la mailing liste "Web Audio Weekly" et parcourir les anciens numéros pour chercher des tutos, des exemples etc intéressants : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
