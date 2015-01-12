@@ -7,7 +7,7 @@
 * Web Audio demos : [http://webaudiodemos.appspot.com/](http://webaudiodemos.appspot.com/)
 * S'abonner à la mailing liste "Web Audio Weekly" et parcourir les anciens numéros pour chercher des tutos, des exemples etc intéressants : [http://blog.chrislowis.co.uk/waw.html](http://blog.chrislowis.co.uk/waw.html)
 * S'inscire sur Google+ et aller voir les communautés Web Audio, Firefox OS etc.
-* Il y a aussi des articles intéressants sur Web Audio sur le site [html5rocks.com](html5rocks.com)
+* Il y a aussi des articles intéressants sur Web Audio sur le site [html5rocks.com](http://html5rocks.com)
 * Contact WebAudio chez Mozilla (ne pas flooder) : https://paul.cx/
 
 Regarder ce code et le comparer avec l'exemple qui lit un fichier audio via URL et le joue, c'est quasi identique : [http://jsbin.com/yocifi/1/edit](http://jsbin.com/yocifi/1/edit)
