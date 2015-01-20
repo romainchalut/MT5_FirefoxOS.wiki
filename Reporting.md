@@ -1,9 +1,9 @@
 Ce wiki est maintenu par l'équipe des Miagistes de Nice et d'Evry !
 
 L'équipe de Nice est composée de (prénom nom pseudo git : adresse mail) : 
-* Nouriel Azria (Felours) : 
+* Nouriel Azria (Felours) : nourielazri@gmail.com 
 * Medhy Salim (BrainZz) : medhy.salim@gmail.com
-* Svetlana Kvasova (kvassova) : 
+* Svetlana Kvasova (kvassova) : kvassova@mail.ru
 
 L'équipe d'Evry est composée de : 
 * Romain Chalut (RomainChalut) : romain.chalut@gmail.com
