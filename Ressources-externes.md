@@ -17,6 +17,7 @@ Parceque dans le projet il faudra être capables de lire des fichiers audio depu
 ### Firefox OS
 * Simulateur Firefox OS dans Firefox : [Simulateur Firefox OS](http://blog.chrislowis.co.uk/waw.html)
 * Créer une application Hello World sur Firefox OS : [Hello World Firefox OS](http://javascriptplayground.com/blog/2013/07/firefoxos1/)
+* Persistance, gestion de fichiers sous Firefox OS : https://developer.mozilla.org/en-US/docs/Web/API/Device_Storage_API
 
 
 ### GitHub 
