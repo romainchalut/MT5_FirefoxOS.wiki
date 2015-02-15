@@ -22,3 +22,64 @@ Parceque dans le projet il faudra être capables de lire des fichiers audio depu
 
 ### GitHub 
 * Forker un repo : http://christopheducamp.com/2013/12/16/forker-un-repo-github/
+
+### Explications de code
+
+* Ok, bon, voici en attachement le code du fichier qui s'occupe de générer la forme d'onde dans le canvas, et voici le code qui l'utilise. La fonction ci-dessous prend en paramètres un buffer audio décodé, la piste à dessiner et optionnellement la largeur et la hauteur de la zone à dessiner (sinon défaut = 600px de large, 200 de haut)
+On crée à l'intérieur un canvas temporaire invisible dans la page html. On dessine la forme d'onde dans ce canvas (temporaryCanvas)
+```javascript
+var waveformDrawer = new WaveformDrawer();
+.....
+View.drawTrack = function(decodedBuffer, track, w, h) {
+    // MICHEL
+    var temporaryCanvas =  document.createElement("canvas");
+    var tempCanvasCtx = temporaryCanvas.getContext('2d');
+
+    if (w) temporaryCanvas.width = w; // View.masterCanvas.width;
+    else temporaryCanvas.width = 600;
+
+    if (h) temporaryCanvas.height = h; // View.masterCanvas.height/currentSong.tracks.length;
+    else temporaryCanvas.height = 200
+
+
+    var trackName = track.name;
+    //trackName = trackName.slice(trackName.lastIndexOf("/")+1, trackName.length-4);
+
+
+    // Sample size in pixels
+    var SAMPLE_HEIGHT = temporaryCanvas.height ;
+
+    //waveformDrawer.init(decodedBuffer, View.masterCanvas, '#83E83E');
+    waveformDrawer.init(decodedBuffer, temporaryCanvas, '#83E83E');
+
+    // First parameter = Y position (top left corner)
+    // second = height of the sample drawing
+    //waveformDrawer.drawWave(y, SAMPLE_HEIGHT);
+    waveformDrawer.drawWave(0, SAMPLE_HEIGHT);
+
+    tempCanvasCtx.strokeStyle = "white";
+    tempCanvasCtx.strokeRect(0, 0, temporaryCanvas.width, SAMPLE_HEIGHT);
+
+    tempCanvasCtx.font = '14pt Arial';
+    tempCanvasCtx.fillStyle = 'white';
+    tempCanvasCtx.fillText(trackName, 10, 20);
+
+
+    // ICI ON COPIE LE CONTENU DU CANVAS DANS UN DATAURL, c'est
+    // une propriété de la track, donc on pourra utiliser un élément <img src=""> 
+    // en mettant comme valeur de l'attribut src la valeur de track.dataURL.
+    // On pourra aussi utiliser ce dataURL pour dessiner la forme d'onde pré-calculée
+    // dans un autre canvas, par exemple avec ce code :
+    /*    
+       var ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        var img = new Image;
+        img.onload = function(){
+            ctx.drawImage(img,0,0); // Or at whatever offset you like
+        };
+        img.src = track.dataURL;
+    */
+
+    track.dataURL = temporaryCanvas.toDataURL();
+};
+```
