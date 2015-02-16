@@ -1,6 +1,8 @@
 ## Ressources externes 
 ###autre 
 http://mainline.essi.fr/HTML5slides/chapter6FR.html#1
+a partir de 13min
+http://www.linaudible.com/2015/02/07/wapx007/
 ### Web Audio
 
 * Intranet de M. Buffa (concernant le projet) : [http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015](http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015)
