@@ -1,8 +1,5 @@
 ## Ressources externes 
-###autre 
-http://mainline.essi.fr/HTML5slides/chapter6FR.html#1
-a partir de 13min
-http://www.linaudible.com/2015/02/07/wapx007/
+
 ### Web Audio
 
 * Intranet de M. Buffa (concernant le projet) : [http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015](http://miageprojet2.unice.fr/Intranet_de_Michel_Buffa/Projet_ann%C3%A9e_Miage_2014-2015)
@@ -12,6 +9,7 @@ http://www.linaudible.com/2015/02/07/wapx007/
 * S'inscire sur Google+ et aller voir les communautés Web Audio, Firefox OS etc.
 * Il y a aussi des articles intéressants sur Web Audio sur le site [html5rocks.com](http://html5rocks.com)
 * Contact WebAudio chez Mozilla (ne pas flooder) : https://paul.cx/
+* Podcast sur MT5 à partir de 13 min : http://www.linaudible.com/2015/02/07/wapx007/
 
 Regarder ce code et le comparer avec l'exemple qui lit un fichier audio via URL et le joue, c'est quasi identique : [http://jsbin.com/yocifi/1/edit](http://jsbin.com/yocifi/1/edit)
 
