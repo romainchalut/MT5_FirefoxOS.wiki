@@ -1,16 +1,16 @@
-Pendant le projet nous avons rencontré diverses difficultés:
+Pendant le projet nous avons rencontré diverses difficultés :
 
 ## Device non reconnu sur Windows
 
-* Solution : pour les Geeksphone Keon, installer le pilote sur le [site officiel](http://downloads.geeksphone.com/).
+* Le Geeksphone Keon n'est pas reconnu par défaut sur Windows. Il faut installer les drivers sur le [site officiel](http://downloads.geeksphone.com/).
 
 ## Performances
 
-* sur navigateur utilisation de la RAM à hauteur de 2Go --> choix de musiques plus courtes
+* Sur un navigateur desktop, le traitement de certaines musiques multipistes peuvent utiliser jusqu'à 2Go de RAM. Sur téléphone, il faut donc se limiter à des musiques courtes et/ou avec peu de pistes.
 
-## issue #10 : persistance des données 
+## Issue #10 : persistance des données 
 
-* deviceStorage prend en paramètre un blob mais traitement en ArrayBuffer pour les AudioBuffer --> création de blob à partir des ArrayBuffer
+* Pour stocker un fichier son (donc des données binaires), on utilise l'objet DeviceStorage, qui prend en paramètre un Blob. Mais l'objet qui génère ces données, AudioBuffer, représente ces données en ArrayBuffer. La solution est de créer un Blob à partir des ArrayBuffer.
 
 ###  Manifest
 
