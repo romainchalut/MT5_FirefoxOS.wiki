@@ -25,6 +25,7 @@ Des erreurs de cross-domain sont levées, il faut ajouter :
 * De même, pour accéder en écriture au DeviceStorage, il faut ajouter dans les permissions `"device-storage:sdcard":  { "access": "readwrite" }`
 * L'objectif était de lire les dossiers d'un DeviceStorage. Or, pour explorer un DeviceStorage (typiquement carte SD), il n'existe qu'une méthode, enumerate(), qui fait un parcours récursif du DeviceStorage en ne retournant que les fichiers, et pas les dossiers. Il faudrait donc parser le chemin de chaque fichier pour en déduire les dossiers, ce qui pourrait devenir très coûteux si la carte SD contient beaucoup de fichiers. Le problème a été contourné en s'abstrayant du DeviceStorage avec un <input type="file"> sur la page d'initialisation.
 * Pour stocker un fichier son (donc des données binaires), on utilise l'objet DeviceStorage, qui prend en paramètre un Blob. Mais l'objet qui génère ces données, AudioBuffer, représente ces données en ArrayBuffer. La solution est de créer un Blob à partir des ArrayBuffer.
+* Pour la vérification du fonctionnement du deviceStorage : Positionnement de la mémoire interne de l’émulateur  sur Windows  %APPDATA%Mozilla\Firefox\Profiles\2rikgtt6.dev-edition-default\extensions\fxos_2_2_simulator@mozilla.org\profile\fake-sdcard
 
 ### Problèmes liés à l'interface
 
