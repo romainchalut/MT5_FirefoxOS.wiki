@@ -1,4 +1,5 @@
 Cette page se veut être un petit guide des difficultés courantes rencontrées lors d'un portage d'une webapp d'un navigateur desktop à Firefox OS.
+
 Nos différents tests réalisés sont présents dans le dossier [Unit_Test](https://github.com/romainchalut/MT5/tree/master/Unit_Test) à la racine du projet.
 ### Device non reconnu sur Windows
 
