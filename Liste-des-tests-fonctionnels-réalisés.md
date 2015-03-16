@@ -10,7 +10,7 @@
 
 * Lecture de musique distante
 * Lecture de musique local
-* Lecture d'une musique personnel
+* Lecture d'une musique personnelle
 * Navigation dans la musique
 * Mise en pause & reprise
 
